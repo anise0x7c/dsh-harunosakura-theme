@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh.md)
 
-A DeepSeek Harness Web GUI theme plugin that brings the "haruno sakura" palette to the
+A DeepSeek Harness theme plugin that brings the "haruno sakura" palette to the
 interface: light is cream paper with cherry pink, dark is plum dusk sakura or moonlit
 violet sakura, accented with new-leaf green and stamen gold.
 

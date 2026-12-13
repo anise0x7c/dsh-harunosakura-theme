@@ -2,7 +2,7 @@
 
 [English](README.md) · **中文**
 
-把「春日樱花」的配色印象移植到 DeepSeek Harness Web GUI 的主题插件：浅色是奶油纸与樱粉，
+DeepSeek Harness「春日樱花」印象配色主题插件：浅色是奶油纸与樱粉，
 深色是梅色暮樱或月夜紫樱，再以新叶绿和花蕊金作为点缀。
 
 ## 三套变体

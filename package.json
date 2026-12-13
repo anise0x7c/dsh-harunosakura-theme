@@ -1,7 +1,6 @@
 {
   "name": "dsh-harunosakura-theme",
   "version": "1.1.1",
-  "private": true,
   "description": "Haruno Sakura color themes for the DeepSeek Harness Web GUI",
   "type": "module",
   "license": "MIT",
