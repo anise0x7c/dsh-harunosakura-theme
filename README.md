@@ -1,57 +1,73 @@
 # dsh-harunosakura-theme
 
-把「春日樱花」的配色印象移植到 DeepSeek Harness Web GUI 的主题插件：浅色是奶油纸与樱粉，
-深色是梅色暮樱或月夜紫樱，再以新叶绿和花蕊金作为点缀。
+**English** · [中文](README.zh.md)
 
-## 三套变体
+A DeepSeek Harness Web GUI theme plugin that brings the "haruno sakura" palette to the
+interface: light is cream paper with cherry pink, dark is plum dusk sakura or moonlit
+violet sakura, accented with new-leaf green and stamen gold.
 
-| 变体 | 方案 | 何时生效 |
+## Three variants
+
+| Variant | Scheme | When it applies |
 | --- | --- | --- |
-| 樱昼 Sakura Bloom | 浅色 | 浅色外观（跟随系统时为系统浅色） |
-| 樱暮 Sakura Dusk | 深色 | 深色外观 + 选中「樱暮」 |
-| 夜樱 Night Sakura | 深色 | 深色外观 + 选中「夜樱」 |
+| Sakura Bloom | Light | Light appearance (system light while following the system) |
+| Sakura Dusk | Dark | Dark appearance with "Sakura Dusk" selected |
+| Night Sakura | Dark | Dark appearance with "Night Sakura" selected |
 
-内置的「浅色 / 深色 / 跟随系统」偏好仍然决定当前是浅色还是深色；插件只在其上叠加樱花的
-alias token 层，因此系统配色切换、外观卡片和字体设置都照常工作。
+### Screenshots
 
-## 配色
+| Sakura Bloom | Sakura Dusk | Night Sakura |
+| --- | --- | --- |
+| ![The Web GUI with a cream paper background and cherry-pink accents](docs/screenshots/bloom.png) | ![The Web GUI with a plum background and pink-violet accents](docs/screenshots/dusk.png) | ![The Web GUI with a midnight-violet background and cherry-pink accents](docs/screenshots/night.png) |
 
-| 角色 | 樱昼 | 樱暮 | 夜樱 |
+The built-in Light / Dark / Follow System preference still decides whether the interface
+is light or dark; the plugin only layers sakura alias tokens on top, so system palette
+switching, the appearance cards, and font settings all keep working.
+
+## Palette
+
+| Role | Sakura Bloom | Sakura Dusk | Night Sakura |
 | --- | --- | --- | --- |
-| 背景 base | `#fdf6f3` | `#1e151a` | `#16131d` |
-| 卡片 surface | `#fffbfa` | `#271c22` | `#1f1a29` |
-| 主色 skra（樱粉） | `#a83258` | `#f2a3ba` | `#f4a6c2` |
-| 错误 love | `#a8352e` | `#f28b80` | `#f78f8f` |
-| 紫藤 iris | `#784c8a` | `#d3a6dc` | `#c9a8f2` |
-| 新叶 leaf | `#306944` | `#93cba1` | `#92c9a5` |
-| 花蕊 gold | `#81530d` | `#e9b76f` | `#ecc37b` |
-| 文字 text | `#443039` | `#f7e9e9` | `#f0e8f6` |
+| base background | `#fdf6f3` | `#1e151a` | `#16131d` |
+| card surface | `#fffbfa` | `#271c22` | `#1f1a29` |
+| primary skra (cherry pink) | `#a83258` | `#f2a3ba` | `#f4a6c2` |
+| error love | `#a8352e` | `#f28b80` | `#f78f8f` |
+| wisteria iris | `#784c8a` | `#d3a6dc` | `#c9a8f2` |
+| new leaf | `#306944` | `#93cba1` | `#92c9a5` |
+| stamen gold | `#81530d` | `#e9b76f` | `#ecc37b` |
+| text | `#443039` | `#f7e9e9` | `#f0e8f6` |
 
 
-## 使用
+## Usage
 
-1. 安装并启用本插件后，界面会自动切换主题。
-2. 打开 **设置 > 通用**，找到 **樱花配色** 行：
-   - **樱昼** 是浅色变体，点击会把外观切换到浅色；
-   - **樱暮** 与 **夜樱** 是两套深色变体，点击会把外观切换到深色；
-   - 点击变体卡片会替换掉 **跟随系统**；点击已经选中的卡片不会改变外观。需要恢复时请用上方的 **外观** 卡片重新选择。
-3. 行底部会显示当前深色变体与保存状态。
+1. After installing and enabling the plugin, the interface switches theme automatically.
+2. Open **Settings > General** and find the **Sakura palette** row:
+   - **Sakura Bloom** is the light variant; clicking switches the appearance to light;
+   - **Sakura Dusk** and **Night Sakura** are the two dark variants; clicking switches the appearance to dark;
+   - clicking a variant card replaces **Follow System**; clicking the already selected card leaves the appearance unchanged. To restore it, pick again with the **Appearance** cards above.
+3. The bottom of the row shows the current dark variant and its save state.
 
-深色变体保存在 profile 配置里：插件行 `harunosakura-theme` 的 `config.darkVariant`，由 DSH
-设置服务写入 profile 的 `cordis.patch.yml`。因此刷新、重启 DSH 或换浏览器都会保留，也可以直接
-编辑该行手动设置。
-
-
-## 已知限制
-
-- 写入依赖 profile 启用 DSH 设置服务与 `configForms`（Web 应用自带）。若该服务缺失，主题仍然生效，
-  但没有设置行、也无法保存；此时可手动编辑 profile patch 中 `harunosakura-theme` 行的 `config.darkVariant`。
-- 「浅色」始终等于樱昼，不提供第二套浅色变体。
-- 主题叠加在内置配色之上；「跟随系统」只按系统浅色/深色切换，不会按系统时间切换整套樱花配色。
-- 若同时启用其他 token 主题插件，后加载的插件会覆盖同名 token；保留一个主题插件可避免选择冲突。
-- 设置行目前提供英文与中文；其他界面语言回退到英文。
+The dark variant is stored in the profile configuration: `config.darkVariant` of the
+`harunosakura-theme` plugin row, written by the DSH settings service into the profile's
+`cordis.patch.yml`. It therefore survives a refresh, a DSH restart, and other browsers;
+you can also edit the row directly to set it by hand.
 
 
-## Thirdparty
+## Known limitations
 
-调色盘结构与框架参考了 Rosé Pine 主题
+- Saving depends on the profile enabling the DSH settings service and `configForms`
+  (shipped with the web app). Without that service the theme still applies, but there is
+  no settings row and nothing can be saved; edit `config.darkVariant` in the profile
+  patch by hand in that case.
+- "Light" always means Sakura Bloom; there is no second light variant.
+- The theme stacks on top of the built-in palette; "Follow System" only switches between
+  the system's light and dark appearance, not between whole sakura palettes by time of day.
+- If another token theme plugin is enabled at the same time, the plugin loaded later wins
+  for tokens with the same name; keep one theme plugin to avoid conflicting choices.
+- The settings row is currently available in English and Chinese; other interface
+  languages fall back to English.
+
+
+## Third-party
+
+The palette structure and framework are inspired by the Rosé Pine theme.

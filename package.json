@@ -18,7 +18,8 @@
     "locale/*.json",
     "docs",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "README.zh.md"
   ],
   "engines": {
     "dsh": "^0.3.0-alpha.1"
