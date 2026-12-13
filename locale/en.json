@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Haruno Sakura theme",
+    "description": "Recolors the Web GUI with a haruno sakura palette: light appearance uses Sakura Bloom, and dark appearance uses Sakura Dusk or Night Sakura. In Settings > General, the Sakura palette row chooses the dark variant; picking a card also switches appearance to that palette's light or dark scheme, replacing System. The choice is saved in this profile's configuration, so it survives a refresh, a restart and other browsers. Disable the plugin to return to the built-in palette.",
+    "detail": "docs/DETAIL.md"
+  }
+}

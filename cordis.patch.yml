@@ -1,0 +1,6 @@
+# 春日樱花主题：把樱昼 / 樱暮 / 夜樱三套配色移植到 DSH Web GUI。
+# 安装：plugin_manager(install_bundle, target = 本目录绝对路径)。
+# 安装后主题立即生效；在「设置 > 通用 > 樱花配色」中切换深色变体。
+- insert:
+    - id: harunosakura-theme
+      name: dsh-harunosakura-theme

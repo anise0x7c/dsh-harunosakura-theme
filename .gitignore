@@ -1,0 +1,11 @@
+node_modules/
+package-lock.json
+*.log
+.DS_Store
+.vscode/
+*.tgz
+.npm-cache/
+.pnpm-store/
+
+# Reference material supplied with the task; not part of this bundle.
+references/
